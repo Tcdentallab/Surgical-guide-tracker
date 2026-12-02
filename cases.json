@@ -318,10 +318,10 @@
       "finDecDate": "eg5l59i05tt1jplgbk1d6dbmag"
     },
     "isDraft": true,
-    "onHold": true,
-    "holdReason": "cancelled",
-    "holdNote": "Patient will be rescheduled per doctor",
-    "holdDate": "2026-10-12"
+    "onHold": false,
+    "holdReason": "",
+    "holdNote": "",
+    "holdDate": ""
   },
   {
     "id": "SG-2026-008",
