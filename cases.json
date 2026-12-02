@@ -1978,7 +1978,7 @@
     "id": "SG-2026-046",
     "pt": "Virginia VanDelist",
     "dr": "DR-5677",
-    "stage": "healing",
+    "stage": "mid-surgery-fu",
     "guideType": "chrome",
     "assignedTo": "TM-DAVID",
     "recDate": "",
@@ -2020,7 +2020,7 @@
       "delDate": "dge8ai9popiklab3teosassgis",
       "onlineMeetDate": "ia52h7944utrg5sr52fqk4iu0o"
     },
-    "isDraft": false
+    "isDraft": true
   },
   {
     "id": "SG-2026-025",
