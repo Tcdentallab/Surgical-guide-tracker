@@ -1920,7 +1920,7 @@
     "createdAt": "2026-10-06",
     "gcalEvents": {},
     "isDraft": false,
-    "stage": "pre-records",
+    "stage": "records-appt",
     "onHold": true,
     "holdReason": "missing-files",
     "holdNote": "",
