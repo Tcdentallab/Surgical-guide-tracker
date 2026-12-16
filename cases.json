@@ -2524,6 +2524,7 @@
     "id": "SG-2026-055",
     "pt": "Linda Maruhnich",
     "dr": "DR-2084",
+    "stage": "surgery-prep",
     "guideType": "chrome",
     "assignedTo": "TM-ARINA",
     "recDate": "",
@@ -2559,6 +2560,7 @@
     "finFabDel": "",
     "finNotes": "",
     "notes": "",
-    "createdAt": "2026-12-16"
+    "createdAt": "2026-12-16",
+    "isDraft": false
   }
 ]
