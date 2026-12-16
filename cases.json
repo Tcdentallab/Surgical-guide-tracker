@@ -1922,6 +1922,7 @@
       "onlineMeetDate": "cuefirnmvvjkrl770jb7bur0qk"
     },
     "isDraft": false,
+    "stage": "surgery-prep",
     "onHold": true,
     "holdReason": "missing-files",
     "holdNote": "",
