@@ -1923,10 +1923,10 @@
     },
     "isDraft": false,
     "stage": "surgery-prep",
-    "onHold": true,
-    "holdReason": "missing-files",
+    "onHold": false,
+    "holdReason": "",
     "holdNote": "",
-    "holdDate": "2026-10-09"
+    "holdDate": ""
   },
   {
     "id": "SG-2026-045",
