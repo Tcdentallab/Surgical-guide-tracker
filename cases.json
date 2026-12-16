@@ -2349,7 +2349,8 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false
+    "isDraft": false,
+    "gcalEvents": {}
   },
   {
     "id": "SG-2026-051",
