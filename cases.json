@@ -2440,7 +2440,11 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false
+    "isDraft": false,
+    "onHold": true,
+    "holdReason": "other",
+    "holdNote": "Dr started surgery but could not place implants",
+    "holdDate": "2026-12-16"
   },
   {
     "id": "SG-2026-053",
