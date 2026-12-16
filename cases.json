@@ -2081,7 +2081,7 @@
     "recDate": "",
     "recStatus": "not-scheduled",
     "onlineMeetDate": "",
-    "onlineMeetStatus": "not-scheduled",
+    "onlineMeetStatus": "completed",
     "meetDeadline": "2026-12-10",
     "surDate": "2026-12-30",
     "surStatus": "scheduled",
@@ -2094,12 +2094,12 @@
     "scanRec": "",
     "prepNotes": "",
     "meetDate": "2026-12-09",
-    "meetStatus": "not-scheduled",
+    "meetStatus": "completed",
     "fabStart": "2026-12-14",
     "fabEnd": "2026-12-23",
     "delDate": "2026-12-25",
     "surDone": "",
-    "delStatus": "pending",
+    "delStatus": "delivered",
     "surNotes": "",
     "fuDate": "",
     "fuStatus": "pending",
@@ -2118,7 +2118,7 @@
       "delDate": "qf1rglhevl1cfn1o2g67b4msuo",
       "finDecDate": "8067fkahmmace1h500at902h0s"
     },
-    "stage": "surgery-prep"
+    "stage": "surgery-appt"
   },
   {
     "id": "SG-2026-047",
