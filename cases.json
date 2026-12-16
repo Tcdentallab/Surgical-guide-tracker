@@ -2606,6 +2606,10 @@
     "finFabDel": "",
     "finNotes": "",
     "notes": "",
-    "createdAt": "2026-12-16"
+    "createdAt": "2026-12-16",
+    "gcalEvents": {
+      "surDate": "d0u782ifanqtfhndfehtgem6hs"
+    },
+    "isDraft": false
   }
 ]
