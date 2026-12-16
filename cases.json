@@ -2444,7 +2444,11 @@
     "onHold": true,
     "holdReason": "other",
     "holdNote": "Dr started surgery but could not place implants",
-    "holdDate": "2026-12-16"
+    "holdDate": "2026-12-16",
+    "gcalEvents": {
+      "surDate": "6d6l42glomp34k4v1slocnsfbk",
+      "delDate": "hiqg50q12lefsnai6fe7e2m268"
+    }
   },
   {
     "id": "SG-2026-053",
