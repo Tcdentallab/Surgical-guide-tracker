@@ -2168,7 +2168,7 @@
     "id": "SG-2026-043",
     "pt": "Dean Stoddard",
     "dr": "DR-426",
-    "stage": "surgery-appt",
+    "stage": "surgery-prep",
     "guideType": "chrome",
     "assignedTo": "",
     "recDate": "",
@@ -2210,7 +2210,7 @@
       "delDate": "73auuv5i51463uf2lf3k8kna7k",
       "onlineMeetDate": "mffnlqhmrod5feh0icaq3oin70"
     },
-    "isDraft": true
+    "isDraft": false
   },
   {
     "id": "SG-2026-048",
