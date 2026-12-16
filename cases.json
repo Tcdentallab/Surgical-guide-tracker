@@ -2350,7 +2350,10 @@
     "notes": "",
     "createdAt": "2026-12-16",
     "isDraft": false,
-    "gcalEvents": {}
+    "gcalEvents": {
+      "surDate": "raosq1flu6bnsc7rv6oi1girvc",
+      "delDate": "qeskhmm9iaq8li1kkb9d5lsm3c"
+    }
   },
   {
     "id": "SG-2026-051",
