@@ -2161,7 +2161,8 @@
     "finNotes": "",
     "notes": "Waiting for doc to set up a meeting 11/5 - AC",
     "createdAt": "2026-11-04",
-    "isDraft": false
+    "isDraft": false,
+    "gcalEvents": {}
   },
   {
     "id": "SG-2026-043",
