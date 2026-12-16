@@ -1922,11 +1922,11 @@
       "onlineMeetDate": "cuefirnmvvjkrl770jb7bur0qk"
     },
     "isDraft": false,
-    "stage": "surgery-prep",
-    "onHold": false,
-    "holdReason": "",
+    "stage": "records-appt",
+    "onHold": true,
+    "holdReason": "missing-files",
     "holdNote": "",
-    "holdDate": ""
+    "holdDate": "2026-10-09"
   },
   {
     "id": "SG-2026-045",
@@ -2118,7 +2118,7 @@
       "delDate": "qf1rglhevl1cfn1o2g67b4msuo",
       "finDecDate": "8067fkahmmace1h500at902h0s"
     },
-    "stage": "surgery-appt"
+    "stage": "surgery-prep"
   },
   {
     "id": "SG-2026-047",
@@ -2168,7 +2168,7 @@
     "id": "SG-2026-043",
     "pt": "Dean Stoddard",
     "dr": "DR-426",
-    "stage": "surgery-appt",
+    "stage": "surgery-prep",
     "guideType": "chrome",
     "assignedTo": "TM-ANDREI",
     "recDate": "",
@@ -2355,7 +2355,7 @@
     "id": "SG-2026-051",
     "pt": "Anthony Mohr",
     "dr": "DR-MU1EYFM2",
-    "stage": "surgery-appt",
+    "stage": "healing",
     "guideType": "resin",
     "assignedTo": "",
     "recDate": "",
