@@ -2251,6 +2251,14 @@
     "finFabDel": "",
     "finNotes": "",
     "notes": "",
-    "createdAt": "2026-12-16"
+    "createdAt": "2026-12-16",
+    "gcalEvents": {
+      "recDate": "3l3bds5e45vae1gp2gt2u3177o",
+      "onlineMeetDate": "bpvq77foke3ejnmef5saan1oos",
+      "surDate": "0908amm2oi8sc825v94lqumqig",
+      "delDate": "eh30p3o8g64lpp1iebv0qqp5vs",
+      "finDecDate": "u1bru897me7cob667d4iunqvvo"
+    },
+    "isDraft": false
   }
 ]
