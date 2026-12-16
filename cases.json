@@ -2269,7 +2269,7 @@
     "stage": "surgery-prep",
     "guideType": "chrome",
     "assignedTo": "TM-DAVID",
-    "recDate": "",
+    "recDate": "2026-12-09",
     "recStatus": "completed",
     "onlineMeetDate": "2026-12-16",
     "onlineMeetStatus": "scheduled",
@@ -2303,7 +2303,10 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false
+    "isDraft": false,
+    "gcalEvents": {
+      "recDate": "gqi28k1r22cvm24qv0tjk94kr0"
+    }
   },
   {
     "id": "SG-2026-050",
