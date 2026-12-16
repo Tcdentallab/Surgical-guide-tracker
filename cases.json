@@ -1922,11 +1922,11 @@
       "onlineMeetDate": "cuefirnmvvjkrl770jb7bur0qk"
     },
     "isDraft": false,
-    "stage": "records-appt",
-    "onHold": true,
-    "holdReason": "missing-files",
+    "stage": "surgery-prep",
+    "onHold": false,
+    "holdReason": "",
     "holdNote": "",
-    "holdDate": "2026-10-09"
+    "holdDate": ""
   },
   {
     "id": "SG-2026-045",
@@ -2312,7 +2312,7 @@
     "id": "SG-2026-050",
     "pt": "Bryon Bahr",
     "dr": "DR-5677",
-    "stage": "healing",
+    "stage": "surgery-appt",
     "guideType": "chrome",
     "assignedTo": "",
     "recDate": "",
@@ -2349,17 +2349,13 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false,
-    "gcalEvents": {
-      "surDate": "raosq1flu6bnsc7rv6oi1girvc",
-      "delDate": "qeskhmm9iaq8li1kkb9d5lsm3c"
-    }
+    "isDraft": false
   },
   {
     "id": "SG-2026-051",
     "pt": "Anthony Mohr",
     "dr": "DR-MU1EYFM2",
-    "stage": "healing",
+    "stage": "surgery-appt",
     "guideType": "resin",
     "assignedTo": "",
     "recDate": "",
@@ -2396,8 +2392,7 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false,
-    "gcalEvents": {}
+    "isDraft": false
   },
   {
     "id": "SG-2026-052",
@@ -2440,15 +2435,7 @@
     "finNotes": "",
     "notes": "",
     "createdAt": "2026-12-16",
-    "isDraft": false,
-    "onHold": true,
-    "holdReason": "other",
-    "holdNote": "Dr started surgery but could not place implants",
-    "holdDate": "2026-12-16",
-    "gcalEvents": {
-      "surDate": "6d6l42glomp34k4v1slocnsfbk",
-      "delDate": "hiqg50q12lefsnai6fe7e2m268"
-    }
+    "isDraft": false
   },
   {
     "id": "SG-2026-053",
